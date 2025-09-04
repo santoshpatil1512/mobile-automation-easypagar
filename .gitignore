@@ -1,0 +1,42 @@
+# Maven build output
+# Ignore build files
+target/
+*.class
+
+# IntelliJ / IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs & temps
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Node (if used alongside Appium tooling)
+node_modules/
+
+# Android / signing (optional)
+*.keystore
+*.jks
+
+# APKs (optional: uncomment if you don't want to commit APKs)
+apps/*.apk
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+
+# Reports/artifacts generated during runs (usually covered by target/)
+# screenshots/
+# reports/
