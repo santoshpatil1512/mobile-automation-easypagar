@@ -10,9 +10,10 @@ public class LoginPage {
     private AndroidDriver driver;
     private TestUtils utils;
 
-    private By usernameField = AppiumBy.id("com.easypagar:id/username");
-    private By passwordField = AppiumBy.id("com.easypagar:id/password");
-    private By loginButton   = AppiumBy.id("com.easypagar:id/login");
+    // Using your provided XPaths
+    private By usernameField = AppiumBy.xpath("//android.widget.EditText[@resource-id='text-input-flat' and @text='Enter E-Mail ID/Mobile Number *']");
+    private By passwordField = AppiumBy.xpath("//android.widget.EditText[@resource-id='text-input-flat' and @text='Password *']");
+    private By loginButton   = AppiumBy.xpath("//android.view.ViewGroup[@content-desc='Log In']");
 
     public LoginPage(AndroidDriver driver) {
         this.driver = driver;

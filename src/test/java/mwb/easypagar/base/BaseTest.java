@@ -11,7 +11,7 @@ import java.net.URL;
 public class BaseTest {
     protected AndroidDriver driver;
 
-    @BeforeClassyy
+    @BeforeClass
     public void setup() throws MalformedURLException {
         UiAutomator2Options options = new UiAutomator2Options();
 

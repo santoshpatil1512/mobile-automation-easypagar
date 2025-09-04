@@ -10,7 +10,18 @@ public class AppSelectPage {
     private AndroidDriver driver;
     private TestUtils utils;
 
-    private By easyPagarApp = AppiumBy.xpath("//android.widget.FrameLayout[@resource-id='android:id/content']/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup[1]/android.widget.ImageView");
+    // Using your provided XPath
+    private By easyPagarApp = AppiumBy.xpath(
+        "//android.widget.FrameLayout[@resource-id='android:id/content']" +
+        "/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup" +
+        "/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup" +
+        "/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup" +
+        "/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup" +
+        "/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup" +
+        "/android.view.ViewGroup/android.view.ViewGroup/android.view.ViewGroup[1]" +
+        "/android.widget.ImageView"
+    );
+
     public AppSelectPage(AndroidDriver driver) {
         this.driver = driver;
         this.utils = new TestUtils(driver);
