@@ -17,8 +17,8 @@ public class LoginTest extends BaseTest {
         langPage.selectEnglish();
 
         LoginPage login = new LoginPage(driver);
-        login.enterUsername("9999900003");
-        login.enterPassword("123456");
+        login.enterUsername("9999900000");
+        login.enterPassword("1234567");
         login.tapLogin();
 
         // TODO: add assertion here
