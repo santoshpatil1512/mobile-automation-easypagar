@@ -65,7 +65,7 @@ mvn -q -Dtest="mwb.easypagar.tests.LoginTest#testValidLogin" test
 - Logs: see `target/surefire-reports` and the console output.
 
 ### Tools used
-- Appium Server 2.x + `uiautomator2`
+- Appium Server 3.x + `uiautomator2`
 - Selenium 4
 - TestNG 7
 - Maven Surefire Plugin
@@ -75,31 +75,5 @@ mvn -q -Dtest="mwb.easypagar.tests.LoginTest#testValidLogin" test
 - `src/test/resources` for test data and capability JSONs
 - Assertions after login; screenshots on failure; simple HTML/Allure reports
 - Property-based configuration for device/app settings
-
-### Push this project to GitHub (from scratch)
-```powershell
-# From project root
-git init
-
-# Recommended .gitignore
-@"
-target/
-.idea/
-*.iml
-*.log
-apps/*.apk
-"@ | Out-File -Encoding utf8 .gitignore
-
-git add .
-git commit -m "Initial commit: Appium + TestNG automation setup"
-
-# Create a new GitHub repo in the UI, then set the remote URL below
-git branch -M main
-git remote add origin https://github.com/<your-username>/easypagar-automation.git
-git push -u origin main
-```
-
----
-If you need CI setup (GitHub Actions) or to parameterize environments/devices, open an issue or extend from here.
 
 
