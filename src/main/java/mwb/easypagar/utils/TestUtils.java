@@ -11,19 +11,22 @@ import java.time.Duration;
 public class TestUtils {
 
     private AndroidDriver driver;
+    private WebDriverWait wait;
 
     public TestUtils(AndroidDriver driver) {
         this.driver = driver;
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10)); // Default timeout
     }
 
+    // Basic element interaction methods
     public WebElement waitForVisible(By locator, int timeoutSeconds) {
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
-        return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+        WebDriverWait customWait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
+        return customWait.until(ExpectedConditions.visibilityOfElementLocated(locator));
     }
 
     public void clickWhenClickable(By locator, int timeoutSeconds) {
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
-        WebElement el = wait.until(ExpectedConditions.elementToBeClickable(locator));
+        WebDriverWait customWait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
+        WebElement el = customWait.until(ExpectedConditions.elementToBeClickable(locator));
         el.click();
     }
 

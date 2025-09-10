@@ -2,7 +2,9 @@
 <suite name="MWB-EasyPagar-MobileAutomation">
     <test name="LoginTests">
         <classes>
-            <class name="mwb.easypagar.tests.LoginTest"/>
+            <!-- <class name="mwb.easypagar.tests.admin.AdminLoginTest"/> -->
+            <class name="mwb.easypagar.tests.user.UserLoginTest"/>
+            <class name="mwb.easypagar.tests.admin.MessageTest"/>
         </classes>
     </test>
 </suite>

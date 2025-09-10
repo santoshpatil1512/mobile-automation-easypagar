@@ -15,21 +15,28 @@ public class BaseTest {
     public void setup() throws MalformedURLException {
         UiAutomator2Options options = new UiAutomator2Options();
 
-        // 1. Device info
-        options.setDeviceName("emulator-5554");
+        // 1. Device info(Emulator-5554)
+        // options.setDeviceName("emulator-5554");
         options.setPlatformName("Android");
         options.setAutomationName("UiAutomator2");
+
+        // 1. Real Device Info
+
+        options.setDeviceName("Android Device"); // name is logical, not strict
+        options.setUdid("8HN7RSTGQ8LJNFGA"); // your real device UDID
 
         // 2. App under test
         options.setApp(System.getProperty("user.dir") + "/apps/EP117_02-09-25.apk");
 
         // 3. Permissions / resets
         options.setCapability("autoGrantPermissions", true);
-        // options.setCapability("fullReset", true);
-        options.setCapability("noReset", false);
-        // options.setCapability("noReset", true);
+        // options.setCapability("noReset", false);
+        options.setCapability("fullReset", true);
 
-        // 4. Initialize driver
+        // 4. Extra: ignore hidden API policy error
+        options.setCapability("ignoreHiddenApiPolicyError", true);
+
+        // 5. Initialize driver
         driver = new AndroidDriver(new URL("http://127.0.0.1:4723/"), options);
     }
 
