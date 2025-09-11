@@ -30,7 +30,28 @@
             <artifactId>testng</artifactId>
             <version>7.11.0</version>
         </dependency>
+
+        <!-- This is lightweight and enough for running tests.
+Logs will start printing in the console, and the SLF4J warning disappears. -->
+
+        <!-- SLF4J Simple Logger -->
+    <dependency>
+        <groupId>org.slf4j</groupId>
+        <artifactId>slf4j-simple</artifactId>
+        <version>2.0.9</version>
+    </dependency>
+
+
+<!-- Use this if you want different log levels, file logging, formatting, etc. -->
+    <!-- Logback Classic Logger -->
+    <dependency>
+        <groupId>ch.qos.logback</groupId>
+        <artifactId>logback-classic</artifactId>
+        <version>1.4.11</version>
+    </dependency>
+
     </dependencies>
+
 
     <build>
         <plugins>

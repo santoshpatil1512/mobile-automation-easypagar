@@ -1,4 +1,4 @@
-package mwb.easypagar.tests.admin;
+package mwb.easypagar.tests.admin.LogInAdmin;
 
 import mwb.easypagar.base.BaseTest;
 import mwb.easypagar.pages.AppSelectPage;

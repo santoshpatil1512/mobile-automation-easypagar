@@ -1,4 +1,4 @@
-package mwb.easypagar.tests.admin;
+package mwb.easypagar.tests.admin.AdminMessageModul;
 
 
 import mwb.easypagar.base.BaseTest;

@@ -3,8 +3,16 @@
     <test name="LoginTests">
         <classes>
             <!-- <class name="mwb.easypagar.tests.admin.AdminLoginTest"/> -->
-            <class name="mwb.easypagar.tests.user.UserLoginTest"/>
-            <class name="mwb.easypagar.tests.admin.MessageTest"/>
+            <!-- <class name="mwb.easypagar.tests.user.LoginUser.UserLoginTest"/> -->
+            <!-- <class name="mwb.easypagar.tests.admin.AdminMessageModul.MessageTest"/> -->
         </classes>
     </test>
+
+        <test name="MessageTests">
+        <classes>
+            <!-- <class name="mwb.easypagar.tests.admin.AdminMessageModul.MessageTest"/> -->
+            <class name="mwb.easypagar.tests.user.UserMessageModul.UserMessageTest"/>
+        </classes>
+    </test>
+
 </suite>

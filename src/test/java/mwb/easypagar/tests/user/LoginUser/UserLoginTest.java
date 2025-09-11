@@ -1,4 +1,4 @@
-package mwb.easypagar.tests.user;
+package mwb.easypagar.tests.user.LoginUser;
 
 import mwb.easypagar.base.BaseTest;
 import mwb.easypagar.pages.AppSelectPage;

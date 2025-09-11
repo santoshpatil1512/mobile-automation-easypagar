@@ -21,7 +21,6 @@ public class BaseTest {
         options.setAutomationName("UiAutomator2");
 
         // 1. Real Device Info
-
         options.setDeviceName("Android Device"); // name is logical, not strict
         options.setUdid("8HN7RSTGQ8LJNFGA"); // your real device UDID
 

@@ -12,18 +12,12 @@ public class AdminHomePage {
 
     // Locators
     private By messageCard = AppiumBy.xpath("//android.widget.ScrollView/android.view.ViewGroup/android.view.ViewGroup[4]/android.view.ViewGroup");
-//android.widget.ScrollView/android.view.ViewGroup/android.view.ViewGroup[4]/android.view.ViewGroup
     // Constructor
     public AdminHomePage(AndroidDriver driver) {
 
         this.driver = driver;
         this.utils = new TestUtils(driver);
     }
-
-    // // Actions
-    // public void openMessages() {
-    // driver.findElement(messageCard).click();
-    // }
 
     public void openMessages() {
         utils.clickWhenClickable(messageCard, 10);
